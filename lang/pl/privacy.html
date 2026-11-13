@@ -65,14 +65,14 @@
 <ul>
   <li>Nigdy nie prosimy o Twoje imię i nazwisko, adres e-mail, numer telefonu, kontakty, zdjęcia ani dokładną lokalizację i ich nie odczytujemy; nie trzeba zakładać konta.</li>
   <li>Twoje postępy, gwiazdki, monety i ustawienia zostają na Twoim urządzeniu. Nie prowadzimy serwera, który by je przechowywał.</li>
-  <li>Losowy numer gracza, podstawowe informacje o urządzeniu, zdarzenia z rozgrywki i raporty o awariach trafiają do Google Firebase, abyśmy mogli naprawiać i ulepszać grę.</li>
+  <li>Losowe ID gracza, podstawowe informacje o urządzeniu, zdarzenia z rozgrywki i raporty o awariach trafiają do Google Firebase, abyśmy mogli naprawiać i ulepszać grę.</li>
   <li>Reklamy dostarcza Google AdMob. Na iPhonie i iPadzie identyfikator reklamowy jest używany tylko wtedy, gdy zezwolisz na śledzenie; w Europie i w Wielkiej Brytanii reklamy czekają na Twoją decyzję w sprawie zgody.</li>
   <li>Zakupy opłacasz przez Apple lub Google, a weryfikuje je RevenueCat. Dane Twojej karty nigdy do nas nie docierają.</li>
   <li>W każdej sprawie napisz na adres kontaktowy podany na końcu tej strony.</li>
 </ul>
 <h2>Jakie dane przetwarza gra</h2>
-<h3>Numer gracza i informacje o urządzeniu</h3>
-<p>Przy pierwszym uruchomieniu Burvia tworzy losowy 8-znakowy numer gracza. Nie ma on nic wspólnego z Twoim imieniem i nazwiskiem, numerem telefonu ani numerem seryjnym urządzenia. Numer jest wysyłany razem z danymi do Firebase (Analytics i Crashlytics), obok modelu urządzenia, wersji systemu operacyjnego, języka, wersji aplikacji i ilości pamięci, a także służy jako Twój anonimowy identyfikator klienta w RevenueCat.</p>
+<h3>ID gracza i informacje o urządzeniu</h3>
+<p>Przy pierwszym uruchomieniu Burvia tworzy losowe 8-znakowe ID gracza. Nie ma ono nic wspólnego z Twoim imieniem i nazwiskiem, numerem telefonu ani numerem seryjnym urządzenia. ID jest wysyłane razem z danymi do Firebase (Analytics i Crashlytics), obok modelu urządzenia, wersji systemu operacyjnego, języka, wersji aplikacji i ilości pamięci, a także służy jako Twój anonimowy identyfikator klienta w RevenueCat.</p>
 <h3>Zdarzenia z rozgrywki (Firebase Analytics)</h3>
 <p>Zapisujemy zdarzenia takie jak rozpoczęcie lub ukończenie poziomu, zdobyte gwiazdki, użyte podpowiedzi i odbitki próbne, codzienna odbitka i codzienny prezent, otwarte ekrany, zmiany ustawień oraz zdarzenia związane z reklamami i zakupami. Analizujemy je zbiorczo, by znaleźć poziomy zbyt trudne lub zbyt łatwe oraz ekrany, które wprowadzają graczy w błąd.</p>
 <h3>Raporty o awariach (Firebase Crashlytics)</h3>
@@ -82,7 +82,7 @@
 <h3>Reklamy (Google AdMob)</h3>
 <p>Burvia wyświetla baner na ekranie poziomu, reklamę między poziomami oraz opcjonalne reklamy z nagrodą, które oglądasz z własnego wyboru w zamian za darmową podpowiedź, podwojone monety, podwojony codzienny prezent lub dodatkowy rylec. Aby dostarczać i mierzyć reklamy, Google otrzymuje identyfikator reklamowy Twojego urządzenia (na iPhonie i iPadzie tylko wtedy, gdy zezwolisz na śledzenie), Twój adres IP, wynikające z niego przybliżone położenie, informacje o urządzeniu i systemie oraz sposób, w jaki reagujesz na reklamy. Twoja odpowiedź w sprawie zgody jest zapisywana na urządzeniu przez narzędzie zgody Google. Gracze, którzy mają Usuń reklamy, nie widzą banera ani reklam między poziomami.</p>
 <h3>Zakupy (RevenueCat, App Store, Google Play)</h3>
-<p>Pakiety monet i Usuń reklamy opłaca się przez Apple lub Google. RevenueCat otrzymuje potwierdzenie zakupu, produkt, Twój numer gracza, kraj i adres IP, aby zweryfikować zakup, włączyć Usuń reklamy i przywrócić go na Twoją prośbę. Dane karty i dane rozliczeniowe pozostają u Apple lub Google.</p>
+<p>Pakiety monet i Usuń reklamy opłaca się przez Apple lub Google. RevenueCat otrzymuje potwierdzenie zakupu, produkt, Twoje ID gracza, kraj i adres IP, aby zweryfikować zakup, włączyć Usuń reklamy i przywrócić go na Twoją prośbę. Dane karty i dane rozliczeniowe pozostają u Apple lub Google.</p>
 <h3>Prośba o ocenę</h3>
 <p>Gra może zaprosić Cię do wystawienia oceny. Okno dialogowe jest dostarczane i obsługiwane przez Apple lub Google; nie otrzymujemy ani Twojej odpowiedzi, ani Twojej tożsamości.</p>
 <h3>Co zostaje na Twoim urządzeniu</h3>
@@ -109,12 +109,12 @@
 <p>Dane trafiają wyłącznie do dostawców wymienionych na tej stronie: Google (Firebase i AdMob) oraz RevenueCat. Firebase i RevenueCat działają w naszym imieniu; Google wykorzystuje dane reklamowe także na potrzeby własnych usług reklamowych. Część tego przetwarzania odbywa się w Stanach Zjednoczonych i innych krajach, z zastosowaniem zabezpieczeń takich jak standardowe klauzule umowne lub Ramy ochrony danych UE–USA. Nikt nie płaci nam za Twoje dane.</p>
 <h2>Twoje prawa</h2>
 <ul>
-  <li>Możesz zapytać, jakie dane posiadamy w związku z Twoim numerem gracza, i otrzymać ich kopię.</li>
+  <li>Możesz zapytać, jakie dane posiadamy w związku z Twoim ID gracza, i otrzymać ich kopię.</li>
   <li>Możesz poprosić o ich sprostowanie lub usunięcie.</li>
   <li>Możesz cofnąć zgodę lub sprzeciwić się przetwarzaniu opartemu na naszym prawnie uzasadnionym interesie.</li>
   <li>Możesz złożyć skargę do swojego krajowego organu ochrony danych.</li>
 </ul>
-<p>Ponieważ nie ma kont, Twój numer gracza to jedyne, czym możemy powiązać dane z Tobą. Napisz z adresu podanego w sekcji Kontakt i podaj numer gracza widoczny w Ustawieniach; odpowiadamy w ciągu 30 dni. Te same kroki powtarzamy na <a href="support.html">stronie pomocy</a>.</p>
+<p>Ponieważ nie ma kont, Twoje ID gracza to jedyne, czym możemy powiązać dane z Tobą. Napisz z adresu podanego w sekcji Kontakt i podaj ID gracza widoczne w Ustawieniach; odpowiadamy w ciągu 30 dni. Te same kroki powtarzamy na <a href="support.html">stronie pomocy</a>.</p>
 <h2>Podstawy prawne i uwagi regionalne</h2>
 <p>Na gruncie GDPR i UK GDPR opieramy się na Twojej zgodzie w przypadku identyfikatorów reklamowych i pomiaru reklam, na naszym prawnie uzasadnionym interesie w utrzymaniu stabilnej i rozwijanej gry w przypadku statystyk i raportów o awariach oraz na umowie z Tobą w przypadku zakupów. Zgodnie z prawem Kalifornii i podobnymi przepisami innych stanów USA przekazywanie identyfikatorów reklamowych Google może być uznane za „udostępnianie” lub „sprzedaż” na potrzeby reklamy ukierunkowanej; możesz z tego zrezygnować przez Opcje prywatności w grze, ustawienia reklam na urządzeniu lub e-mailem. Korzystanie z tych praw nie wiąże się z gorszym traktowaniem.</p>
 <h2>Dzieci</h2>

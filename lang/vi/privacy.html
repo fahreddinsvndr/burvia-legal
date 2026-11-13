@@ -65,14 +65,14 @@
 <ul>
   <li>Chúng tôi không bao giờ yêu cầu hay đọc tên, địa chỉ e-mail, số điện thoại, danh bạ, ảnh hoặc vị trí chính xác của bạn, và bạn không cần tạo tài khoản.</li>
   <li>Tiến trình chơi, sao, xu và cài đặt của bạn nằm trên thiết bị của bạn. Chúng tôi không vận hành máy chủ nào để lưu chúng.</li>
-  <li>Một mã người chơi ngẫu nhiên, thông tin cơ bản về thiết bị, sự kiện trong trò chơi và báo cáo sự cố được gửi đến Google Firebase để chúng tôi sửa lỗi và cải thiện trò chơi.</li>
+  <li>Một ID người chơi ngẫu nhiên, thông tin cơ bản về thiết bị, sự kiện trong trò chơi và báo cáo sự cố được gửi đến Google Firebase để chúng tôi sửa lỗi và cải thiện trò chơi.</li>
   <li>Quảng cáo đến từ Google AdMob. Trên iPhone và iPad, mã định danh quảng cáo chỉ được dùng nếu bạn cho phép theo dõi; ở châu Âu và Vương quốc Anh, quảng cáo chờ lựa chọn đồng ý của bạn.</li>
   <li>Giao dịch mua được thanh toán qua Apple hoặc Google và do RevenueCat xác minh. Thông tin thẻ của bạn không bao giờ đến tay chúng tôi.</li>
   <li>Với mọi yêu cầu, hãy viết đến địa chỉ liên hệ ở cuối trang này.</li>
 </ul>
 <h2>Trò chơi xử lý những gì</h2>
-<h3>Mã người chơi và thông tin thiết bị</h3>
-<p>Trong lần khởi chạy đầu tiên, Burvia tạo một mã người chơi ngẫu nhiên gồm 8 ký tự. Mã này không liên quan đến tên, số điện thoại hay số sê-ri thiết bị của bạn. Mã được gửi kèm dữ liệu đến Firebase (Analytics và Crashlytics), cùng với kiểu máy, phiên bản hệ điều hành, ngôn ngữ, phiên bản ứng dụng và dung lượng bộ nhớ, đồng thời đóng vai trò mã khách hàng ẩn danh của bạn tại RevenueCat.</p>
+<h3>ID người chơi và thông tin thiết bị</h3>
+<p>Trong lần khởi chạy đầu tiên, Burvia tạo một ID người chơi ngẫu nhiên gồm 8 ký tự. ID này không liên quan đến tên, số điện thoại hay số sê-ri thiết bị của bạn. ID được gửi kèm dữ liệu đến Firebase (Analytics và Crashlytics), cùng với kiểu máy, phiên bản hệ điều hành, ngôn ngữ, phiên bản ứng dụng và dung lượng bộ nhớ, đồng thời đóng vai trò mã khách hàng ẩn danh của bạn tại RevenueCat.</p>
 <h3>Sự kiện trong trò chơi (Firebase Analytics)</h3>
 <p>Chúng tôi ghi lại các sự kiện như bắt đầu hoặc hoàn thành một màn chơi, số sao nhận được, gợi ý và bản in thử đã dùng, bản in hằng ngày và quà hằng ngày, màn hình đã mở, cài đặt đã thay đổi, cùng các sự kiện quảng cáo và giao dịch mua. Chúng tôi xem chúng ở dạng tổng hợp để tìm ra những màn chơi quá khó hoặc quá dễ và những màn hình khiến người chơi bối rối.</p>
 <h3>Báo cáo sự cố (Firebase Crashlytics)</h3>
@@ -82,7 +82,7 @@
 <h3>Quảng cáo (Google AdMob)</h3>
 <p>Burvia hiển thị một biểu ngữ trên màn hình màn chơi, một quảng cáo giữa các màn chơi, và các quảng cáo có thưởng tùy chọn mà bạn tự chọn xem để đổi lấy một gợi ý miễn phí, xu nhân đôi, quà hằng ngày nhân đôi hoặc thêm một burin. Để phân phối và đo lường quảng cáo, Google nhận mã định danh quảng cáo của thiết bị (trên iPhone và iPad chỉ khi bạn cho phép theo dõi), địa chỉ IP, vị trí gần đúng suy ra từ đó, thông tin thiết bị và hệ thống cùng cách bạn phản ứng với quảng cáo. Câu trả lời đồng ý của bạn được công cụ đồng ý của Google lưu trên thiết bị của bạn. Người chơi đã sở hữu Xóa quảng cáo sẽ không thấy biểu ngữ và quảng cáo giữa các màn chơi.</p>
 <h3>Giao dịch mua (RevenueCat, App Store, Google Play)</h3>
-<p>Các gói xu và Xóa quảng cáo được thanh toán qua Apple hoặc Google. RevenueCat nhận biên nhận giao dịch, sản phẩm, mã người chơi, quốc gia và địa chỉ IP của bạn để xác minh giao dịch, bật Xóa quảng cáo và khôi phục khi bạn yêu cầu. Thông tin thẻ và thanh toán vẫn ở phía Apple hoặc Google.</p>
+<p>Các gói xu và Xóa quảng cáo được thanh toán qua Apple hoặc Google. RevenueCat nhận biên nhận giao dịch, sản phẩm, ID người chơi, quốc gia và địa chỉ IP của bạn để xác minh giao dịch, bật Xóa quảng cáo và khôi phục khi bạn yêu cầu. Thông tin thẻ và thanh toán vẫn ở phía Apple hoặc Google.</p>
 <h3>Lời nhắc đánh giá</h3>
 <p>Trò chơi có thể mời bạn đánh giá. Hộp thoại này do Apple hoặc Google cung cấp và vận hành; chúng tôi không nhận được câu trả lời lẫn danh tính của bạn.</p>
 <h3>Những gì ở lại trên thiết bị của bạn</h3>
@@ -97,7 +97,7 @@
 </ul>
 <h2>Sự đồng ý và lựa chọn của bạn</h2>
 <ul>
-  <li>Tại Khu vực Kinh tế châu Âu, Vương quốc Anh và các khu vực tương tự, biểu mẫu đồng ý của Google xuất hiện trong lần khởi chạy đầu tiên, trước khi có bất kỳ yêu cầu quảng cáo nào. Bạn có thể chấp nhận hoặc từ chối, và có thể mở lại bất cứ lúc nào trong Cài đặt › Tùy chọn quyền riêng tư (hiển thị ở nơi có áp dụng biểu mẫu đồng ý).</li>
+  <li>Tại Khu vực Kinh tế châu Âu, Vương quốc Anh và các khu vực tương tự, biểu mẫu đồng ý của Google xuất hiện trong lần khởi chạy đầu tiên, trước khi có bất kỳ yêu cầu quảng cáo nào. Bạn có thể chấp nhận hoặc từ chối, và có thể mở lại bất cứ lúc nào trong Cài đặt › Lựa chọn quyền riêng tư (hiển thị ở nơi có áp dụng biểu mẫu đồng ý).</li>
   <li>Trên iPhone và iPad, iOS hỏi liệu Burvia có được phép theo dõi bạn trên các ứng dụng và trang web của công ty khác hay không. Nếu bạn từ chối, không có mã định danh quảng cáo nào được chia sẻ. Bạn có thể đổi câu trả lời trong Cài đặt iOS › Quyền riêng tư & Bảo mật › Theo dõi.</li>
   <li>Trên Android, bạn có thể đặt lại hoặc xóa mã định danh quảng cáo trong Cài đặt › Google › Quảng cáo.</li>
   <li>Từ chối đồng ý không ngăn bạn chơi; quảng cáo vẫn có thể hiển thị nhưng không được cá nhân hóa.</li>
@@ -109,14 +109,14 @@
 <p>Dữ liệu chỉ được gửi đến các nhà cung cấp nêu trên trang này: Google (Firebase và AdMob) và RevenueCat. Firebase và RevenueCat hoạt động thay mặt chúng tôi; Google cũng dùng dữ liệu quảng cáo cho các dịch vụ quảng cáo của riêng mình. Một phần việc xử lý này diễn ra tại Hoa Kỳ và các quốc gia khác, được bảo vệ bằng các công cụ như điều khoản hợp đồng tiêu chuẩn hoặc Khung quyền riêng tư dữ liệu EU-US. Không ai trả tiền cho chúng tôi để lấy dữ liệu của bạn.</p>
 <h2>Quyền của bạn</h2>
 <ul>
-  <li>Hỏi chúng tôi đang giữ dữ liệu nào gắn với mã người chơi của bạn và nhận một bản sao.</li>
+  <li>Hỏi chúng tôi đang giữ dữ liệu nào gắn với ID người chơi của bạn và nhận một bản sao.</li>
   <li>Yêu cầu chúng tôi chỉnh sửa hoặc xóa dữ liệu đó.</li>
   <li>Rút lại sự đồng ý hoặc phản đối việc xử lý dựa trên lợi ích hợp pháp của chúng tôi.</li>
   <li>Khiếu nại với cơ quan bảo vệ dữ liệu tại địa phương của bạn.</li>
 </ul>
-<p>Vì không có tài khoản, mã người chơi là thứ duy nhất chúng tôi dùng để tìm dữ liệu của bạn. Hãy viết từ địa chỉ nêu trong mục Liên hệ và cung cấp mã người chơi hiển thị trong Cài đặt; chúng tôi trả lời trong vòng 30 ngày. Các bước này cũng được nhắc lại tại <a href="support.html">trang hỗ trợ</a>.</p>
+<p>Vì không có tài khoản, ID người chơi là thứ duy nhất chúng tôi dùng để tìm dữ liệu của bạn. Hãy viết từ địa chỉ nêu trong mục Liên hệ và cung cấp ID người chơi hiển thị trong Cài đặt; chúng tôi trả lời trong vòng 30 ngày. Các bước này cũng được nhắc lại tại <a href="support.html">trang hỗ trợ</a>.</p>
 <h2>Cơ sở pháp lý và lưu ý theo khu vực</h2>
-<p>Theo GDPR và UK GDPR, chúng tôi dựa vào sự đồng ý của bạn đối với mã định danh quảng cáo và đo lường quảng cáo, dựa vào lợi ích hợp pháp của chúng tôi trong việc duy trì một trò chơi ổn định và ngày càng tốt hơn đối với số liệu thống kê và báo cáo sự cố, và dựa vào hợp đồng với bạn đối với giao dịch mua. Theo luật California và luật của các tiểu bang khác của Hoa Kỳ tương tự, việc chuyển mã định danh quảng cáo cho Google có thể được coi là “chia sẻ” hoặc “bán” cho mục đích quảng cáo nhắm mục tiêu; bạn có thể từ chối qua Tùy chọn quyền riêng tư trong trò chơi, cài đặt quảng cáo của thiết bị hoặc bằng e-mail. Bạn sẽ không bị đối xử tệ hơn khi thực hiện các quyền này.</p>
+<p>Theo GDPR và UK GDPR, chúng tôi dựa vào sự đồng ý của bạn đối với mã định danh quảng cáo và đo lường quảng cáo, dựa vào lợi ích hợp pháp của chúng tôi trong việc duy trì một trò chơi ổn định và ngày càng tốt hơn đối với số liệu thống kê và báo cáo sự cố, và dựa vào hợp đồng với bạn đối với giao dịch mua. Theo luật California và luật của các tiểu bang khác của Hoa Kỳ tương tự, việc chuyển mã định danh quảng cáo cho Google có thể được coi là “chia sẻ” hoặc “bán” cho mục đích quảng cáo nhắm mục tiêu; bạn có thể từ chối qua Lựa chọn quyền riêng tư trong trò chơi, cài đặt quảng cáo của thiết bị hoặc bằng e-mail. Bạn sẽ không bị đối xử tệ hơn khi thực hiện các quyền này.</p>
 <h2>Trẻ em</h2>
 <p>Burvia dành cho người chơi từ 13 tuổi trở lên và không hướng đến trẻ em. Nếu bạn tin rằng có trẻ em đã chơi trò chơi, hãy cho chúng tôi biết và dữ liệu liên quan sẽ được xóa.</p>
 <h2>Bảo mật</h2>

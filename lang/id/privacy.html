@@ -65,14 +65,14 @@
 <ul>
   <li>Kami tidak pernah meminta atau membaca nama, alamat e-mail, nomor telepon, kontak, foto, atau lokasi persis Anda, dan tidak ada akun yang perlu dibuat.</li>
   <li>Kemajuan, bintang, koin, dan pengaturan Anda tersimpan di perangkat Anda. Kami tidak menjalankan server yang menyimpannya.</li>
-  <li>Nomor pemain acak, informasi dasar perangkat, peristiwa permainan, dan laporan kerusakan dikirim ke Google Firebase agar kami dapat memperbaiki dan meningkatkan gim.</li>
+  <li>ID pemain acak, informasi dasar perangkat, peristiwa permainan, dan laporan kerusakan dikirim ke Google Firebase agar kami dapat memperbaiki dan meningkatkan gim.</li>
   <li>Iklan berasal dari Google AdMob. Di iPhone dan iPad, ID iklan hanya digunakan jika Anda mengizinkan pelacakan; di Eropa dan Inggris Raya, iklan menunggu pilihan persetujuan Anda.</li>
   <li>Pembelian dibayar melalui Apple atau Google dan diverifikasi oleh RevenueCat. Detail kartu Anda tidak pernah sampai kepada kami.</li>
   <li>Untuk permintaan apa pun, tulislah ke alamat kontak di akhir halaman ini.</li>
 </ul>
 <h2>Apa yang diproses gim</h2>
-<h3>Nomor pemain dan informasi perangkat</h3>
-<p>Saat pertama kali dibuka, Burvia membuat nomor pemain acak sepanjang 8 karakter. Nomor ini tidak berkaitan dengan nama, nomor telepon, atau nomor seri perangkat Anda. Nomor tersebut ikut terkirim bersama data ke Firebase (Analytics dan Crashlytics), bersama model perangkat, versi sistem operasi, bahasa, versi aplikasi, dan ukuran memori, serta berfungsi sebagai ID pelanggan anonim Anda di RevenueCat.</p>
+<h3>ID pemain dan informasi perangkat</h3>
+<p>Saat pertama kali dibuka, Burvia membuat ID pemain acak sepanjang 8 karakter. ID ini tidak berkaitan dengan nama, nomor telepon, atau nomor seri perangkat Anda. ID tersebut ikut terkirim bersama data ke Firebase (Analytics dan Crashlytics), bersama model perangkat, versi sistem operasi, bahasa, versi aplikasi, dan ukuran memori, serta berfungsi sebagai ID pelanggan anonim Anda di RevenueCat.</p>
 <h3>Peristiwa permainan (Firebase Analytics)</h3>
 <p>Kami mencatat peristiwa seperti memulai atau menyelesaikan level, bintang yang diperoleh, petunjuk dan cetak uji yang digunakan, cetakan harian dan hadiah harian, layar yang dibuka, pengaturan yang diubah, serta peristiwa iklan dan pembelian. Kami membacanya secara agregat untuk menemukan level yang terlalu sulit atau terlalu mudah dan layar yang membingungkan pemain.</p>
 <h3>Laporan kerusakan (Firebase Crashlytics)</h3>
@@ -82,7 +82,7 @@
 <h3>Iklan (Google AdMob)</h3>
 <p>Burvia menampilkan spanduk di layar level, iklan di antara level, dan iklan berhadiah opsional yang Anda pilih untuk ditonton demi mendapat petunjuk gratis, koin ganda, hadiah harian ganda, atau satu burin tambahan. Untuk menayangkan dan mengukur iklan, Google menerima ID iklan perangkat Anda (di iPhone dan iPad hanya jika Anda mengizinkan pelacakan), alamat IP Anda, perkiraan lokasi yang diturunkan darinya, detail perangkat dan sistem, serta cara Anda bereaksi terhadap iklan. Jawaban persetujuan Anda disimpan di perangkat Anda oleh alat persetujuan Google. Pemain yang memiliki Hapus Iklan tidak melihat spanduk maupun iklan di antara level.</p>
 <h3>Pembelian (RevenueCat, App Store, Google Play)</h3>
-<p>Paket koin dan Hapus Iklan dibayar melalui Apple atau Google. RevenueCat menerima bukti pembelian, produk, nomor pemain, negara, dan alamat IP Anda sehingga dapat memverifikasi pembelian, mengaktifkan Hapus Iklan, dan memulihkannya saat Anda memintanya. Detail kartu dan penagihan tetap berada pada Apple atau Google.</p>
+<p>Paket koin dan Hapus Iklan dibayar melalui Apple atau Google. RevenueCat menerima bukti pembelian, produk, ID pemain, negara, dan alamat IP Anda sehingga dapat memverifikasi pembelian, mengaktifkan Hapus Iklan, dan memulihkannya saat Anda memintanya. Detail kartu dan penagihan tetap berada pada Apple atau Google.</p>
 <h3>Permintaan penilaian</h3>
 <p>Gim dapat mengajak Anda memberi penilaian. Dialog tersebut disediakan dan dijalankan oleh Apple atau Google; kami tidak menerima jawaban maupun identitas Anda.</p>
 <h3>Yang tetap berada di perangkat Anda</h3>
@@ -97,7 +97,7 @@
 </ul>
 <h2>Persetujuan dan pilihan Anda</h2>
 <ul>
-  <li>Di Wilayah Ekonomi Eropa, Inggris Raya, dan wilayah serupa, formulir persetujuan Google muncul saat pertama kali dibuka, sebelum iklan apa pun diminta. Anda dapat menerima atau menolak, dan dapat membukanya kembali kapan saja di Pengaturan › Opsi privasi (ditampilkan di tempat yang menerapkan formulir persetujuan).</li>
+  <li>Di Wilayah Ekonomi Eropa, Inggris Raya, dan wilayah serupa, formulir persetujuan Google muncul saat pertama kali dibuka, sebelum iklan apa pun diminta. Anda dapat menerima atau menolak, dan dapat membukanya kembali kapan saja di Pengaturan › Pilihan privasi (ditampilkan di tempat yang menerapkan formulir persetujuan).</li>
   <li>Di iPhone dan iPad, iOS menanyakan apakah Burvia boleh melacak Anda di aplikasi dan situs milik perusahaan lain. Jika Anda menolak, tidak ada ID iklan yang dibagikan. Anda dapat mengubah jawaban di Pengaturan iOS › Privasi & Keamanan › Pelacakan.</li>
   <li>Di Android, Anda dapat mereset atau menghapus ID iklan di Setelan › Google › Iklan.</li>
   <li>Menolak persetujuan tidak menghalangi permainan; iklan masih mungkin ditampilkan, tetapi tidak dipersonalisasi.</li>
@@ -109,14 +109,14 @@
 <p>Data hanya dikirim ke penyedia yang disebut di halaman ini: Google (Firebase dan AdMob) dan RevenueCat. Firebase dan RevenueCat bertindak atas nama kami; Google juga menggunakan data iklan untuk layanan iklannya sendiri. Sebagian pemrosesan ini berlangsung di Amerika Serikat dan negara lain, dilindungi oleh sarana seperti klausul kontraktual standar atau Kerangka Privasi Data UE-AS. Tidak ada pihak yang membayar kami untuk data Anda.</p>
 <h2>Hak Anda</h2>
 <ul>
-  <li>Menanyakan data apa yang kami simpan tentang nomor pemain Anda dan menerima salinannya.</li>
+  <li>Menanyakan data apa yang kami simpan tentang ID pemain Anda dan menerima salinannya.</li>
   <li>Meminta kami memperbaiki atau menghapusnya.</li>
   <li>Menarik persetujuan atau menolak pemrosesan yang didasarkan pada kepentingan sah kami.</li>
   <li>Mengajukan keluhan kepada otoritas perlindungan data setempat Anda.</li>
 </ul>
-<p>Karena tidak ada akun, nomor pemain Anda adalah satu-satunya pegangan kami atas data Anda. Tulislah dari alamat yang tercantum di bagian Kontak dan sertakan nomor pemain yang ditampilkan di Pengaturan; kami menjawab dalam 30 hari. Langkah-langkahnya diulang di <a href="support.html">halaman dukungan</a>.</p>
+<p>Karena tidak ada akun, ID pemain Anda adalah satu-satunya pegangan kami atas data Anda. Tulislah dari alamat yang tercantum di bagian Kontak dan sertakan ID pemain yang ditampilkan di Pengaturan; kami menjawab dalam 30 hari. Langkah-langkahnya diulang di <a href="support.html">halaman dukungan</a>.</p>
 <h2>Dasar hukum dan catatan regional</h2>
-<p>Berdasarkan GDPR dan UK GDPR, kami mengandalkan persetujuan Anda untuk pengenal iklan dan pengukuran iklan, kepentingan sah kami atas gim yang stabil dan terus membaik untuk statistik dan laporan kerusakan, serta kontrak kami dengan Anda untuk pembelian. Berdasarkan hukum California dan negara bagian AS lain yang serupa, penerusan pengenal iklan kepada Google dapat dianggap sebagai “pembagian” atau “penjualan” untuk iklan bertarget; Anda dapat memilih keluar melalui Opsi privasi di dalam gim, pengaturan iklan perangkat Anda, atau melalui e-mail. Anda tidak akan diperlakukan lebih buruk karena menggunakan hak-hak ini.</p>
+<p>Berdasarkan GDPR dan UK GDPR, kami mengandalkan persetujuan Anda untuk pengenal iklan dan pengukuran iklan, kepentingan sah kami atas gim yang stabil dan terus membaik untuk statistik dan laporan kerusakan, serta kontrak kami dengan Anda untuk pembelian. Berdasarkan hukum California dan negara bagian AS lain yang serupa, penerusan pengenal iklan kepada Google dapat dianggap sebagai “pembagian” atau “penjualan” untuk iklan bertarget; Anda dapat memilih keluar melalui Pilihan privasi di dalam gim, pengaturan iklan perangkat Anda, atau melalui e-mail. Anda tidak akan diperlakukan lebih buruk karena menggunakan hak-hak ini.</p>
 <h2>Anak-anak</h2>
 <p>Burvia ditujukan bagi pemain berusia 13 tahun ke atas dan tidak ditujukan kepada anak-anak. Jika Anda yakin seorang anak telah memainkannya, beri tahu kami dan data terkait akan dihapus.</p>
 <h2>Keamanan</h2>
