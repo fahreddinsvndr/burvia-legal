@@ -27,3 +27,13 @@ li { margin: 4px 0; }
 .chooser { list-style: none; padding: 0; columns: 2; column-gap: 24px; }
 .chooser li { break-inside: avoid; }
 @media (max-width: 480px) { h1 { font-size: 24px; } .card { padding: 18px 16px; } .chooser { columns: 1; } }
+/* Landing page (index.html, lang/<code>/index.html) */
+.hero { text-align: center; }
+.appicon { border-radius: 22px; box-shadow: 0 2px 10px rgba(0,0,0,.18); }
+.lead { font-size: 18px; margin: 0 0 18px; }
+.stores { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.store { display: inline-block; padding: 10px 18px; border-radius: 10px; background: var(--pill); color: var(--pillfg);
+  text-decoration: none; font-weight: 700; min-height: 44px; }
+.gallery { display: flex; gap: 12px; overflow-x: auto; margin-top: 18px; padding-bottom: 6px; }
+.gallery img { width: 200px; height: auto; border-radius: 10px; border: 1px solid var(--line); flex: none; }
+footer { margin-top: 28px; }
